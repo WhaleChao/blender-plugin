@@ -154,6 +154,17 @@ security controls and headless configuration. The headless entry point is:
 blender --background scene.blend --command scenario_blender
 ```
 
+The [`scenario-blender` skill](skills/scenario-blender/SKILL.md) teaches an agent
+this server's tools, quotes and approvals. Install it with the
+[skills CLI](https://github.com/vercel-labs/skills):
+
+```sh
+npx skills add scenario-labs/blender-plugin --skill scenario-blender
+```
+
+The other skills it names, such as `scenario`, come from
+[scenario-labs/skills](https://github.com/scenario-labs/skills#install).
+
 ### Authentication
 
 **Credentials > Sign in with Scenario** opens your web browser on Scenario's
@@ -234,7 +245,8 @@ channel (support@scenario.com), not necessarily the same licence.
   package `com.scenarioinc.scenario`. Scenario for Unity is MIT-licensed; this
   extension is GPL-3.0-or-later because Blender add-ons that import bpy must be
   GPL-compatible.
-- [Scenario skills for agents](https://github.com/scenario-labs/skills) (MIT).
+- [Scenario skills for agents](https://github.com/scenario-labs/skills) (MIT). The
+  `scenario-blender` skill is [published from this repository](#agents-mcp).
 - The [Scenario MCP server](https://mcp.scenario.com) provides Scenario tools
   outside Blender. The [MCP guide](docs/MCP.md#local-server-and-mcpscenariocom)
   explains how it relates to this extension's local server.
@@ -250,6 +262,8 @@ and the extension manifest declare GPL-3.0-or-later, and the extension ZIP
 includes the same GPL text. Bundled dependencies, adopted sources and assets
 retain their original licences and notices; see the
 [SDK bundle](docs/SDK_BUNDLE.md) and [source adoption](docs/STUDIO_ADOPTION.md).
+The published agent skills in `skills/` are MIT-licensed; see
+[LICENSES/MIT.txt](LICENSES/MIT.txt).
 The [bundled icon notice](scenario/icons/README.md) records the generator, the
 font option and the icons' first-party design origin. Scenario Inc. made the
 exploration gallery covers (`docs/images/exploration-*.png`) and also publishes
