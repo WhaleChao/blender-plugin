@@ -143,6 +143,15 @@ through `prepare_result_application` with `purpose: "world"` and the image's `as
 9. `apply_result_application` with `context_id` and `application_id` imports one new model group at
    that cursor. `scene_summary` confirms it.
 
+## Related skills
+
+Model skills from [scenario-labs/skills](https://github.com/scenario-labs/skills); the Overview
+says how to load a missing one.
+
+- `scenario-3d`: models for the `3d` and `edit3d` lanes.
+- `scenario-skyboxes`: the `panorama` lane and a 360 environment for the World.
+- `scenario-video`: models for the `video` lane.
+
 ## Common mistakes
 
 - `generate` without a fresh `estimate_cost` and the user's yes, or a task ceiling that covers it. A
